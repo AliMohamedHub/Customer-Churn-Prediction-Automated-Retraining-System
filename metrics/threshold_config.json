@@ -1,0 +1,21 @@
+{
+  "best_model": "xgboost",
+  "optimal_threshold": 0.060000000000000005,
+  "default_threshold": 0.5,
+  "business_assumptions": {
+    "intervention_cost_per_customer": 20.0,
+    "saved_churner_value": 200.0
+  },
+  "xgboost_val_metrics": {
+    "roc_auc": 0.9112018707403216,
+    "pr_auc": 0.7429967403555165
+  },
+  "threshold_curve_summary": {
+    "best_ev": 3785740.0,
+    "best_precision": 0.40418275118986713,
+    "best_recall": 0.9741434069424205,
+    "tp_at_best": 26071,
+    "fp_at_best": 38432,
+    "fn_at_best": 692
+  }
+}

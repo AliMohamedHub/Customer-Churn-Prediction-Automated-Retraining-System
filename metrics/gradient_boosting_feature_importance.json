@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "Contract_Month-to-month",
+    "importance": 0.46728980585128954
+  },
+  {
+    "feature": "PaymentMethod_Electronic check",
+    "importance": 0.18261957862757347
+  },
+  {
+    "feature": "tenure",
+    "importance": 0.09831117589897843
+  },
+  {
+    "feature": "InternetService_Fiber optic",
+    "importance": 0.05811107938717093
+  },
+  {
+    "feature": "OnlineSecurity_No",
+    "importance": 0.050541703777562716
+  },
+  {
+    "feature": "MonthlyCharges",
+    "importance": 0.027272829276586162
+  },
+  {
+    "feature": "TechSupport_No",
+    "importance": 0.014644666688737786
+  },
+  {
+    "feature": "Contract_Two year",
+    "importance": 0.008841444059666205
+  },
+  {
+    "feature": "PaperlessBilling_Yes",
+    "importance": 0.008159257491574808
+  },
+  {
+    "feature": "PaperlessBilling_No",
+    "importance": 0.007093338561076591
+  },
+  {
+    "feature": "Dependents_No",
+    "importance": 0.006684883552103833
+  },
+  {
+    "feature": "MultipleLines_No",
+    "importance": 0.006012981611606618
+  },
+  {
+    "feature": "Dependents_Yes",
+    "importance": 0.005986108306551272
+  },
+  {
+    "feature": "TotalCharges",
+    "importance": 0.005116787688017718
+  },
+  {
+    "feature": "charges_diff",
+    "importance": 0.00489219496091756
+  },
+  {
+    "feature": "SeniorCitizen_0",
+    "importance": 0.004426011066378436
+  },
+  {
+    "feature": "StreamingTV_Yes",
+    "importance": 0.003286248724743624
+  },
+  {
+    "feature": "StreamingTV_No",
+    "importance": 0.0032397685690152343
+  },
+  {
+    "feature": "StreamingMovies_Yes",
+    "importance": 0.003131858172551512
+  },
+  {
+    "feature": "SeniorCitizen_1",
+    "importance": 0.002979628691183343
+  }
+]

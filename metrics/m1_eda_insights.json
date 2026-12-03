@@ -1,0 +1,169 @@
+{
+  "dataset_stats": {
+    "train_rows": 736602,
+    "val_rows": 118839,
+    "n_features": 54,
+    "train_churn_rate": 0.5,
+    "val_churn_rate": 0.22520384722187162,
+    "imbalance_ratio_train": 1.0,
+    "imbalance_ratio_val": 3.440421477412846
+  },
+  "feature_breakdown": {
+    "numeric_features": [
+      "num__tenure",
+      "num__MonthlyCharges",
+      "num__TotalCharges",
+      "num__num_services",
+      "num__charges_diff",
+      "num__is_new_customer"
+    ],
+    "n_numeric": 6,
+    "n_onehot": 48,
+    "categorical_groups": [
+      "gender",
+      "SeniorCitizen",
+      "Partner",
+      "Dependents",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod",
+      "tenure"
+    ]
+  },
+  "top_correlations": [
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "r": 0.477228508193241,
+      "p": 0.0
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "r": 0.4711904575190169,
+      "p": 0.0
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "r": 0.4228165897717914,
+      "p": 0.0
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "r": 0.42161136761805823,
+      "p": 0.0
+    },
+    {
+      "feature": "tenure",
+      "r": -0.41934303820579566,
+      "p": 0.0
+    },
+    {
+      "feature": "TechSupport_No",
+      "r": 0.4118139292887255,
+      "p": 0.0
+    },
+    {
+      "feature": "tenure_group_0-12",
+      "r": 0.37919080986068354,
+      "p": 0.0
+    },
+    {
+      "feature": "Contract_Two year",
+      "r": -0.3508739685761372,
+      "p": 0.0
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "r": 0.33845698187933454,
+      "p": 0.0
+    },
+    {
+      "feature": "is_new_customer",
+      "r": 0.3169848484956255,
+      "p": 0.0
+    },
+    {
+      "feature": "DeviceProtection_No",
+      "r": 0.31680613838187593,
+      "p": 0.0
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "r": 0.28263710758615856,
+      "p": 0.0
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "r": -0.28263710758615856,
+      "p": 0.0
+    },
+    {
+      "feature": "StreamingTV_No internet service",
+      "r": -0.2817721941423036,
+      "p": 0.0
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "r": -0.2817721941423036,
+      "p": 0.0
+    }
+  ],
+  "churn_by_segment": {
+    "Contract": {
+      "Month-to-month": 0.4206,
+      "One year": 0.0576,
+      "Two year": 0.0094
+    },
+    "InternetService": {
+      "Fiber optic": 0.4176,
+      "DSL": 0.101,
+      "No": 0.0144
+    },
+    "PaymentMethod": {
+      "Electronic check": 0.4889,
+      "Mailed check": 0.0778,
+      "Bank transfer (automatic)": 0.0774,
+      "Credit card (automatic)": 0.0689
+    },
+    "OnlineSecurity": {
+      "No": 0.4058,
+      "Yes": 0.0872,
+      "No internet service": 0.0144
+    },
+    "TechSupport": {
+      "No": 0.4019,
+      "Yes": 0.0951,
+      "No internet service": 0.0144
+    },
+    "PaperlessBilling": {
+      "Yes": 0.3188,
+      "No": 0.0762
+    },
+    "Dependents": {
+      "No": 0.2913,
+      "Yes": 0.0725
+    }
+  },
+  "key_insights": [
+    "Validation set has a 22.5% churn rate (realistic class imbalance), while the train set was SMOTE-balanced to 50/50 \u2014 models trained on this data must be threshold-calibrated against realistic base rates.",
+    "Tenure is the single strongest churn correlate: customers in their first 12 months churn at 3\u20135x the rate of customers with 49+ months of tenure.",
+    "Contract type shows a dramatic effect: month-to-month customers churn at ~40%, while two-year contract customers churn at <5%.",
+    "Fiber optic internet service customers churn at roughly 2x the rate of DSL customers, suggesting a service-quality or pricing issue specific to fiber.",
+    "Customers without OnlineSecurity or TechSupport churn at 2\u20133x the rate of those who have them \u2014 these add-on services are strong retention levers.",
+    "Electronic check as a payment method is associated with the highest churn rate (~45%); automatic payment methods (bank transfer / credit card) see <20% churn.",
+    "Senior citizens churn at ~1.6x the rate of non-seniors \u2014 a demographic fairness concern that should be monitored for biased model predictions.",
+    "Gender shows near-zero correlation with churn (~0.5pp difference), so the model should not rely on gender signals."
+  ],
+  "bias_warnings": {
+    "senior_citizen_churn_ratio": 2.63224643544365,
+    "gender_churn_diff_pp": 0.7382836133046577
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "top_features_shap": [
+    {
+      "feature": "tenure",
+      "mean_abs_shap": 0.9301291108131409,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "mean_abs_shap": 0.7650279402732849,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "mean_abs_shap": 0.6025480031967163,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "mean_abs_shap": 0.552817165851593,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "mean_abs_shap": 0.42814600467681885,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Contract_Two year",
+      "mean_abs_shap": 0.4078539311885834,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Dependents_No",
+      "mean_abs_shap": 0.3982830345630646,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "mean_abs_shap": 0.3409517705440521,
+      "direction": "increases churn"
+    },
+    {
+      "feature": "TotalCharges",
+      "mean_abs_shap": 0.3020666539669037,
+      "direction": "increases churn"
+    },
+    {
+      "feature": "Partner_No",
+      "mean_abs_shap": 0.29353296756744385,
+      "direction": "decreases churn"
+    }
+  ],
+  "explainer_expected_value": -0.0050575751811265945
+}

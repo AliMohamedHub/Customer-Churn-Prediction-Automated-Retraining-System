@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "PaymentMethod_Electronic check",
+    "importance": 0.14453504543694837
+  },
+  {
+    "feature": "Contract_Month-to-month",
+    "importance": 0.1364949106627865
+  },
+  {
+    "feature": "InternetService_Fiber optic",
+    "importance": 0.08026992351396622
+  },
+  {
+    "feature": "tenure",
+    "importance": 0.07363144494606662
+  },
+  {
+    "feature": "OnlineSecurity_No",
+    "importance": 0.06781355594238074
+  },
+  {
+    "feature": "TechSupport_No",
+    "importance": 0.06666448930136253
+  },
+  {
+    "feature": "Contract_Two year",
+    "importance": 0.06100787173380547
+  },
+  {
+    "feature": "MonthlyCharges",
+    "importance": 0.03832038599657866
+  },
+  {
+    "feature": "tenure_group_0-12",
+    "importance": 0.032995184060367264
+  },
+  {
+    "feature": "TotalCharges",
+    "importance": 0.02897502926766873
+  },
+  {
+    "feature": "InternetService_DSL",
+    "importance": 0.020940453774690677
+  },
+  {
+    "feature": "Contract_One year",
+    "importance": 0.01809742986131173
+  },
+  {
+    "feature": "OnlineBackup_No",
+    "importance": 0.015653982432356876
+  },
+  {
+    "feature": "OnlineSecurity_Yes",
+    "importance": 0.015162789039228875
+  },
+  {
+    "feature": "is_new_customer",
+    "importance": 0.013623170936025993
+  },
+  {
+    "feature": "OnlineSecurity_No internet service",
+    "importance": 0.013183058838111005
+  },
+  {
+    "feature": "TechSupport_No internet service",
+    "importance": 0.012427540539337832
+  },
+  {
+    "feature": "StreamingTV_No internet service",
+    "importance": 0.011996002920210452
+  },
+  {
+    "feature": "InternetService_No",
+    "importance": 0.011319266626274067
+  },
+  {
+    "feature": "tenure_group_61-72",
+    "importance": 0.01090891903897599
+  }
+]

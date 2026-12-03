@@ -1,0 +1,302 @@
+{
+  "xgboost_top20": [
+    {
+      "feature": "Contract_Month-to-month",
+      "importance": 0.32966625690460205
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "importance": 0.11426693201065063
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "importance": 0.11330486834049225
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "importance": 0.043490175157785416
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "importance": 0.036309197545051575
+    },
+    {
+      "feature": "TechSupport_No",
+      "importance": 0.025207553058862686
+    },
+    {
+      "feature": "Dependents_Yes",
+      "importance": 0.024071967229247093
+    },
+    {
+      "feature": "gender_Male",
+      "importance": 0.017854543402791023
+    },
+    {
+      "feature": "Contract_Two year",
+      "importance": 0.0173196904361248
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "importance": 0.01664157770574093
+    },
+    {
+      "feature": "tenure",
+      "importance": 0.012392573058605194
+    },
+    {
+      "feature": "StreamingMovies_No",
+      "importance": 0.01220131665468216
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "importance": 0.011834820732474327
+    },
+    {
+      "feature": "StreamingTV_No",
+      "importance": 0.011629777029156685
+    },
+    {
+      "feature": "Dependents_No",
+      "importance": 0.010951901786029339
+    },
+    {
+      "feature": "SeniorCitizen_0",
+      "importance": 0.010896015912294388
+    },
+    {
+      "feature": "SeniorCitizen_1",
+      "importance": 0.01079497579485178
+    },
+    {
+      "feature": "MultipleLines_No",
+      "importance": 0.010267674922943115
+    },
+    {
+      "feature": "OnlineBackup_Yes",
+      "importance": 0.010094457305967808
+    },
+    {
+      "feature": "InternetService_DSL",
+      "importance": 0.009838373400270939
+    }
+  ],
+  "all_features_xgboost": [
+    {
+      "feature": "tenure",
+      "importance": 0.012392573058605194
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance": 0.004620849154889584
+    },
+    {
+      "feature": "TotalCharges",
+      "importance": 0.0025315883103758097
+    },
+    {
+      "feature": "num_services",
+      "importance": 0.002862021792680025
+    },
+    {
+      "feature": "charges_diff",
+      "importance": 0.002313760807737708
+    },
+    {
+      "feature": "is_new_customer",
+      "importance": 0.0025020227767527103
+    },
+    {
+      "feature": "gender_Female",
+      "importance": 0.0069700791500508785
+    },
+    {
+      "feature": "gender_Male",
+      "importance": 0.017854543402791023
+    },
+    {
+      "feature": "SeniorCitizen_0",
+      "importance": 0.010896015912294388
+    },
+    {
+      "feature": "SeniorCitizen_1",
+      "importance": 0.01079497579485178
+    },
+    {
+      "feature": "Partner_No",
+      "importance": 0.008588233962655067
+    },
+    {
+      "feature": "Partner_Yes",
+      "importance": 0.008363485336303711
+    },
+    {
+      "feature": "Dependents_No",
+      "importance": 0.010951901786029339
+    },
+    {
+      "feature": "Dependents_Yes",
+      "importance": 0.024071967229247093
+    },
+    {
+      "feature": "PhoneService_No",
+      "importance": 0.003976482432335615
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "importance": 0.001581926248036325
+    },
+    {
+      "feature": "MultipleLines_No",
+      "importance": 0.010267674922943115
+    },
+    {
+      "feature": "MultipleLines_No phone service",
+      "importance": 0.0
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "importance": 0.005214350763708353
+    },
+    {
+      "feature": "InternetService_DSL",
+      "importance": 0.009838373400270939
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "importance": 0.11330486834049225
+    },
+    {
+      "feature": "InternetService_No",
+      "importance": 0.002651142654940486
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "importance": 0.043490175157785416
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "importance": 0.0012180133489891887
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "importance": 0.008111798204481602
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "importance": 0.0069942111149430275
+    },
+    {
+      "feature": "OnlineBackup_No internet service",
+      "importance": 0.0
+    },
+    {
+      "feature": "OnlineBackup_Yes",
+      "importance": 0.010094457305967808
+    },
+    {
+      "feature": "DeviceProtection_No",
+      "importance": 0.007523458916693926
+    },
+    {
+      "feature": "DeviceProtection_No internet service",
+      "importance": 0.0
+    },
+    {
+      "feature": "DeviceProtection_Yes",
+      "importance": 0.004488855600357056
+    },
+    {
+      "feature": "TechSupport_No",
+      "importance": 0.025207553058862686
+    },
+    {
+      "feature": "TechSupport_No internet service",
+      "importance": 0.0
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "importance": 0.008489225059747696
+    },
+    {
+      "feature": "StreamingTV_No",
+      "importance": 0.011629777029156685
+    },
+    {
+      "feature": "StreamingTV_No internet service",
+      "importance": 0.0
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "importance": 0.01664157770574093
+    },
+    {
+      "feature": "StreamingMovies_No",
+      "importance": 0.01220131665468216
+    },
+    {
+      "feature": "StreamingMovies_No internet service",
+      "importance": 0.0
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "importance": 0.006143996026366949
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "importance": 0.32966625690460205
+    },
+    {
+      "feature": "Contract_One year",
+      "importance": 0.008836783468723297
+    },
+    {
+      "feature": "Contract_Two year",
+      "importance": 0.0173196904361248
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "importance": 0.011834820732474327
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "importance": 0.036309197545051575
+    },
+    {
+      "feature": "PaymentMethod_Bank transfer (automatic)",
+      "importance": 0.008067415095865726
+    },
+    {
+      "feature": "PaymentMethod_Credit card (automatic)",
+      "importance": 0.009435482323169708
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "importance": 0.11426693201065063
+    },
+    {
+      "feature": "PaymentMethod_Mailed check",
+      "importance": 0.004385522101074457
+    },
+    {
+      "feature": "tenure_group_0-12",
+      "importance": 0.0014847340062260628
+    },
+    {
+      "feature": "tenure_group_13-24",
+      "importance": 0.006083546206355095
+    },
+    {
+      "feature": "tenure_group_25-48",
+      "importance": 0.0057514081709086895
+    },
+    {
+      "feature": "tenure_group_49-60",
+      "importance": 0.007027663290500641
+    },
+    {
+      "feature": "tenure_group_61-72",
+      "importance": 0.004747284110635519
+    }
+  ]
+}

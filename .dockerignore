@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.pyc
+.ipynb_checkpoints
+notebooks
+experiments
+figures
+reports
+docs
+mlflow
+data/raw
+README.md

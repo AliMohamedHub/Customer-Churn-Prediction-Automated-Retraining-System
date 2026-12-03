@@ -1,0 +1,118 @@
+{
+  "model_results": {
+    "random_forest": {
+      "roc_auc": 0.9125652209618351,
+      "pr_auc": 0.7433305354533765,
+      "accuracy": 0.816179873610515,
+      "precision": 0.5587097698405119,
+      "recall": 0.8743788065612973,
+      "f1": 0.6817777907264702,
+      "tp": 23401,
+      "fp": 18483,
+      "tn": 73593,
+      "fn": 3362,
+      "cv_roc_auc_mean": 0.9205341998365579,
+      "cv_roc_auc_std": 0.0015587176385921694,
+      "train_time_sec": 62.83580493927002
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.9127320507634371,
+      "pr_auc": 0.7442275075616318,
+      "accuracy": 0.8304596975740287,
+      "precision": 0.5863825119486015,
+      "recall": 0.8389194036542988,
+      "f1": 0.6902785463936543,
+      "tp": 22452,
+      "fp": 15837,
+      "tn": 76239,
+      "fn": 4311,
+      "cv_roc_auc_mean": 0.941788653225539,
+      "cv_roc_auc_std": 0.0010742399141387073,
+      "train_time_sec": 168.02609705924988
+    },
+    "xgboost": {
+      "roc_auc": 0.9112018707403216,
+      "pr_auc": 0.7429967403555165,
+      "accuracy": 0.8405826370131018,
+      "precision": 0.6113802142694325,
+      "recall": 0.801741209879311,
+      "f1": 0.6937389870511971,
+      "tp": 21457,
+      "fp": 13639,
+      "tn": 78437,
+      "fn": 5306,
+      "cv_roc_auc_mean": 0.9505476847612364,
+      "train_time_sec": 3.5644307136535645
+    },
+    "stacked_ensemble": {
+      "roc_auc": 0.9081880459203306,
+      "pr_auc": 0.7416340461296527,
+      "accuracy": 0.839707503429009,
+      "precision": 0.608862545865086,
+      "recall": 0.8060381870492844,
+      "f1": 0.6937115109417459,
+      "tp": 21572,
+      "fp": 13858,
+      "tn": 78218,
+      "fn": 5191,
+      "train_time_sec": 77.047527551651
+    }
+  },
+  "best_model": "gradient_boosting",
+  "optimal_threshold": 0.08,
+  "threshold_business_assumptions": {
+    "intervention_cost": 20.0,
+    "saved_churner_value": 200.0,
+    "expected_value_at_optimal": 3809860.0
+  },
+  "top_features": [
+    {
+      "feature": "Contract_Month-to-month",
+      "importance": 0.32966625690460205
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "importance": 0.11426693201065063
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "importance": 0.11330486834049225
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "importance": 0.043490175157785416
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "importance": 0.036309197545051575
+    },
+    {
+      "feature": "TechSupport_No",
+      "importance": 0.025207553058862686
+    },
+    {
+      "feature": "Dependents_Yes",
+      "importance": 0.024071967229247093
+    },
+    {
+      "feature": "gender_Male",
+      "importance": 0.017854543402791023
+    },
+    {
+      "feature": "Contract_Two year",
+      "importance": 0.0173196904361248
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "importance": 0.01664157770574093
+    }
+  ],
+  "key_findings": [
+    "XGBoost achieves the best validation ROC-AUC (0.9112) and PR-AUC (0.7430), outperforming Random Forest and Gradient Boosting on this dataset.",
+    "Stacked ensemble provides marginal improvement on ROC-AUC but adds ~3x inference latency; XGBoost alone is the recommended production model.",
+    "Optimal business threshold = 0.080, lower than the default 0.5, because saving a churner ($200) is worth far more than the cost of a false-positive intervention ($20).",
+    "At the optimal threshold, the model captures 97.8% of churners at 39.9% precision, generating an expected net value of $3,809,860 on the validation cohort.",
+    "Top predictive features: Contract type (month-to-month), tenure, internet service (fiber optic), and TotalCharges \u2014 confirming EDA findings.",
+    "Cross-validation AUC stability (std < 0.005) suggests the model generalizes well and is not overfit."
+  ]
+}

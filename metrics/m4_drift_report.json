@@ -1,0 +1,539 @@
+{
+  "summary": {
+    "n_features_checked": 54,
+    "n_major_drift": 3,
+    "n_minor_drift": 0,
+    "n_retrain_triggers": 3,
+    "global_retrain_recommended": true,
+    "reference_set_size": 118839,
+    "current_set_size": 118839,
+    "drift_assumptions": {
+      "psi_warn_threshold": 0.1,
+      "psi_alert_threshold": 0.25,
+      "retrain_if_major_drift_count_ge": 3,
+      "retrain_if_any_drift_count_ge": 5
+    }
+  },
+  "top_drifted_features": [
+    {
+      "feature": "tenure",
+      "psi": 22.82209191134606,
+      "ks_statistic": 0.5136108516564427,
+      "p_value": 0.0,
+      "drift_severity": "major",
+      "retrain_trigger": true
+    },
+    {
+      "feature": "TotalCharges",
+      "psi": 3.8043683575560086,
+      "ks_statistic": 0.4847314433813815,
+      "p_value": 0.0,
+      "drift_severity": "major",
+      "retrain_trigger": true
+    },
+    {
+      "feature": "MonthlyCharges",
+      "psi": 1.1594124210369716,
+      "ks_statistic": 0.3193227812418482,
+      "p_value": 0.0,
+      "drift_severity": "major",
+      "retrain_trigger": true
+    },
+    {
+      "feature": "num_services",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "charges_diff",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "is_new_customer",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "gender_Female",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "gender_Male",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "SeniorCitizen_0",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "SeniorCitizen_1",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    }
+  ],
+  "all_features": [
+    {
+      "feature": "tenure",
+      "psi": 22.82209191134606,
+      "ks_statistic": 0.5136108516564427,
+      "p_value": 0.0,
+      "drift_severity": "major",
+      "retrain_trigger": true
+    },
+    {
+      "feature": "TotalCharges",
+      "psi": 3.8043683575560086,
+      "ks_statistic": 0.4847314433813815,
+      "p_value": 0.0,
+      "drift_severity": "major",
+      "retrain_trigger": true
+    },
+    {
+      "feature": "MonthlyCharges",
+      "psi": 1.1594124210369716,
+      "ks_statistic": 0.3193227812418482,
+      "p_value": 0.0,
+      "drift_severity": "major",
+      "retrain_trigger": true
+    },
+    {
+      "feature": "num_services",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "charges_diff",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "is_new_customer",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "gender_Female",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "gender_Male",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "SeniorCitizen_0",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "SeniorCitizen_1",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Partner_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Partner_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Dependents_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Dependents_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PhoneService_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "MultipleLines_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "MultipleLines_No phone service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "InternetService_DSL",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "InternetService_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "OnlineBackup_No internet service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "OnlineBackup_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "DeviceProtection_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "DeviceProtection_No internet service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "DeviceProtection_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "TechSupport_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "TechSupport_No internet service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "StreamingTV_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "StreamingTV_No internet service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "StreamingMovies_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "StreamingMovies_No internet service",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Contract_One year",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "Contract_Two year",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PaymentMethod_Bank transfer (automatic)",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PaymentMethod_Credit card (automatic)",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "PaymentMethod_Mailed check",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "tenure_group_0-12",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "tenure_group_13-24",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "tenure_group_25-48",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "tenure_group_49-60",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    },
+    {
+      "feature": "tenure_group_61-72",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "p_value": 1.0,
+      "drift_severity": "none",
+      "retrain_trigger": false
+    }
+  ],
+  "retrain_decision": {
+    "should_retrain": true,
+    "reason": "3 major + 0 minor drift features detected",
+    "recommended_action": "Trigger automated retraining pipeline; alert MLOps team",
+    "timestamp": "2026-07-09 22:18:01 UTC"
+  }
+}
